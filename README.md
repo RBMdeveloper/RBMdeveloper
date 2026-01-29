@@ -1,5 +1,5 @@
 # Hi there 👋 I’m Raja Babu Mahato  
-### aka **Raja GeoDev**
+### **Raja GeoDev**
 
 🚀 Full-Stack Developer | Web & Mobile Applications | GIS & Spatial Data Enthusiast  
 
